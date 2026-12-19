@@ -1,5 +1,17 @@
 # PlusClouds Development Machines 
 
+- Assembly
+
+- C
+
+- C++
+
+- Rust
+
+- Go programming language
+
+- Lisp
+
 ## License
 
 MIT License
