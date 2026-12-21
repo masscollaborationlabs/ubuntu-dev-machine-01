@@ -12,6 +12,8 @@
 
 - Lisp
 
+- Python
+
 ## License
 
 MIT License
