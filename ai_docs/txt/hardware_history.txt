@@ -1,0 +1,9 @@
+donanım mimarileri aralarındaki farkları anlamak Linux kernelinin tarihsel gelişimini ve donanımların tarihsel gelişimini incelemek gibi bir niyetim var
+
+misal Thinkpad x280 almak orada kod yazmak low level
+
+benim amacım donanım mimarilerine tarihsel bakmak
+
+ne eklenmiş çıkarılmış
+
+belgelendirmelerini varsa okumak
