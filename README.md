@@ -1,18 +1,18 @@
 # PlusClouds Development Machines 
 
-- Assembly
+1 - Assembly
 
-- C
+2 - C
 
-- C++
+3 - C++
 
-- Rust
+4 - Rust
 
-- Go programming language
+5 - Go programming language
 
-- Lisp
+6 - Lisp (Emacs Lisp, Guile Scheme...)
 
-- Python
+7 - Python
 
 ## License
 
